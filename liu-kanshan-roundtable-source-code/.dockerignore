@@ -1,0 +1,9 @@
+node_modules
+dist
+server.log
+server.err.log
+dev.out.log
+dev.err.log
+.env
+.env.local
+.git
